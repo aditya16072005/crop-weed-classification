@@ -124,6 +124,8 @@ Input (256x256x3)
 - **False Negatives**: Weeds misclassified as crops
 - **True Positives**: Weeds correctly identified
 - <img width="1200" height="400" alt="new_Figure_1" src="https://github.com/user-attachments/assets/f9fecdd4-6991-4152-98c7-4b728447b904" />
+<img width="1476" height="723" alt="new_Figure_2" src="https://github.com/user-attachments/assets/123c072b-f17a-454d-8912-52730e15b0aa" />
+
 
 
 ## 🔄 Future Improvements
