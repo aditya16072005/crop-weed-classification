@@ -128,22 +128,5 @@ Input (256x256x3)
 
 
 
-## 🔄 Future Improvements
 
-- [ ] Transfer learning with pre-trained models
-- [ ] Multi-class classification for specific crop/weed types
-- [ ] Real-time inference capabilities
-- [ ] Mobile deployment optimization
-- [ ] Additional data augmentation techniques
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📞 Contact
-
-For questions or support, please open an issue in the repository.
